@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stage - Killian Lamour</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    h3 {
+      color: var(--bleu-fonce);
+      margin-top: 40px;
+    }
+    .section-visuelle {
+      text-align: center;
+      margin: 40px 0;
+    }
+    .section-visuelle img {
+      width: 95%;
+      max-width: 1000px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    ul {
+      margin-left: 20px;
+    }
+    .context {
+      margin: 30px 0;
+      font-size: 18px;
+      text-align: justify;
+    }
+    .header-projet { width: 100%; display: flex; justify-content: center; margin-bottom: 30px; }
+    .header-projet .inner { display: flex; align-items: center; gap: 15px; flex-wrap: wrap; justify-content: center; }
+    .header-projet img { height: 55px; max-width: 100%; }
+    .header-projet h2 { margin: 0; font-size: 28px; color: var(--bleu-fonce); text-align: center; line-height: 1.3; }
+    .header-projet .subtitle { display: block; font-size: 20px; font-weight: normal; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="sae.html">Projets & Réalisations</a></li>
+        <li><a href="stage.html">Stage</a></li>
+        <li><a href="alternance.html">Alternance</a></li>
+        <li><a href="perspectives.html">Perspectives</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <div class="header-projet">
+      <div class="inner">
+        <img src="images/logo-sogefi.png" alt="Logo SOGEFI SIG">
+        <h2>
+          Stage chez SOGEFI SIG –<br>
+          <span class="subtitle">Acquisition et gestion de données autour de la voirie</span>
+        </h2>
+      </div>
+    </div>
+
+    <p><strong>Période :</strong> 28 avril – 20 juin 2025 (8 semaines, 280 heures)</p>
+    <p><strong>Encadrement :</strong> Nicolas Tessier (Expert Voirie, maître de stage) – Sabine Letellier (tutrice pédagogique)</p>
+    <p><strong>Lieu :</strong> SOGEFI SIG, Sarzeau (Morbihan) – BUT 2 Sciences des Données</p>
+
+    <p class="context">
+      SOGEFI SIG est une entreprise de géomatique qui accompagne les collectivités dans la structuration et la valorisation
+      de leurs données territoriales, notamment à travers sa solution « Mon Territoire Voirie ». Ma mission principale a porté
+      sur un <strong>diagnostic complet du réseau de voirie de la commune d'Auray</strong> (66 km de voirie communale, plus 5 km
+      de voirie départementale en gestion municipale), dans une logique d'aide à la décision pour la collectivité.
+    </p>
+
+    <h3>Objectifs du stage</h3>
+    <ul>
+      <li>Établir un état des lieux objectif de l'ensemble du patrimoine voirie</li>
+      <li>Hiérarchiser les interventions selon le niveau de dégradation des tronçons</li>
+      <li>Planifier les budgets d'entretien sur plusieurs années</li>
+      <li>Structurer un référentiel SIG fiable, à jour et exploitable</li>
+      <li>Renforcer mes compétences en SIG (QGIS), en analyse et en visualisation de données</li>
+    </ul>
+
+    <h3>Constitution du référentiel voirie (QGIS)</h3>
+    <ul>
+      <li>Construction d'un référentiel SIG du réseau à partir de la <strong>BD TOPO</strong> (IGN)</li>
+      <li>Édition, correction et enrichissement des données sous <strong>QGIS</strong> : table attributaire (nom de voie, longueur, type de revêtement, hiérarchie, sens de circulation)</li>
+      <li>Contrôle topologique : fermeture des nœuds, suppression des doublons, fusion de segments</li>
+      <li>Validation croisée avec le référent SIG de la commune</li>
+    </ul>
+
+    <div class="section-visuelle">
+      <img src="images/stage-referentiel-qgis.png" alt="Référentiel voirie sous QGIS">
+      <p>Référentiel SIG du réseau de voirie de la commune, construit et contrôlé sous QGIS.</p>
+    </div>
+
+    <h3>Relevés de terrain et captation vidéo immersive</h3>
+    <ul>
+      <li>Campagne terrain (≈ 3 semaines) avec une tablette équipée d'un GPS et d'une application de saisie SIG</li>
+      <li>Géolocalisation et codification des pathologies (fissures, nids-de-poule, affaissements, arrachements…) avec niveau de gravité et photos géoréférencées</li>
+      <li>Captation vidéo avec un véhicule équipé d'une caméra frontale et d'une caméra 360°</li>
+      <li>Contrôle qualité des vidéos et repérage des zones à refilmer</li>
+    </ul>
+
+    <h3>Traitement par vidéocodage</h3>
+    <ul>
+      <li>Saisie via un logiciel de vidéocodage interne, relié au référentiel SIG</li>
+      <li>Codage de la signalisation horizontale (gauche / droite / axe), du mobilier urbain, de l'état des trottoirs et des aménagements cyclables</li>
+      <li>Plusieurs milliers d'enregistrements, avec contrôle qualité par un second visionnage</li>
+    </ul>
+
+    <h3>Système de notation des tronçons et cartographie</h3>
+    <ul>
+      <li>Méthodologie multicritère : note structurelle, note superficielle et note globale pondérée par la hiérarchie de la voie</li>
+      <li>Construction du modèle de calcul sous <strong>Excel</strong> (formules conditionnelles, pondérations, onglets par zone)</li>
+      <li>Production de cartes thématiques sous QGIS (hiérarchie des voies, agglomération / hors agglomération, pathologies, note globale) en projection Lambert 93</li>
+    </ul>
+
+    <div class="section-visuelle">
+      <img src="images/stage-carte-etat.png" alt="Carte de l'état du réseau routier d'Auray">
+      <p>Carte de synthèse de l'état général du réseau routier, combinant notes superficielle et structurelle.</p>
+    </div>
+
+    <h3>Préconisations d'entretien et simulations budgétaires</h3>
+    <ul>
+      <li>Préconisations d'entretien établies à partir du Bordereau de Prix Unitaire (BPU) de la commune</li>
+      <li>Niveaux de priorité attribués à chaque tronçon : urgent, à court terme, à moyen terme</li>
+      <li>Étude financière : <strong>5 scénarios budgétaires simulés sur 10 ans</strong>, avec recalcul annuel de la note globale du réseau</li>
+      <li>Budget 2025 estimé à environ <strong>199 548 € HT</strong>, premier palier d'un plan d'investissement progressif sur 10 ans</li>
+    </ul>
+
+    <div class="section-visuelle">
+      <img src="images/stage-simulation-budget.png" alt="Programmation budgetaire de l'entretien sur 10 ans">
+      <p>Programmation budgétaire de l'entretien sur 10 ans : coût par programme de travaux et budget cumulé (premier palier en 2025 ≈ 199 548 € HT).</p>
+    </div>
+
+    <h3>Restitution finale et formation des utilisateurs</h3>
+    <ul>
+      <li>Participation à la réunion de restitution en mairie (élus, services techniques, Directeur Général des Services) avec un support PowerPoint</li>
+      <li>Accompagnement des agents communaux dans la prise en main de l'outil « Mon Territoire Voirie »</li>
+    </ul>
+
+    <h3>Outils utilisés</h3>
+    <ul>
+      <li><strong>QGIS</strong> – traitement SIG, symbologie, projection Lambert 93</li>
+      <li><strong>Mon Territoire Voirie</strong> – solution métier de SOGEFI</li>
+      <li><strong>Excel</strong> – modélisation de la notation et simulations budgétaires</li>
+      <li><strong>Tablette GPS</strong> et application de saisie terrain</li>
+    </ul>
+
+    <h3>Compétences développées</h3>
+    <ul>
+      <li>Structuration et fiabilisation d'une base de données spatiale</li>
+      <li>Analyse spatiale et cartographie thématique</li>
+      <li>Modélisation de données techniques et simulation budgétaire</li>
+      <li>Rigueur, autonomie et restitution claire pour des décideurs non spécialistes</li>
+    </ul>
+
+    <h3>Liens avec les compétences du BUT SD</h3>
+    <ul>
+      <li><strong>Recueillir et préparer les données</strong> : référentiel SIG à partir de la BD TOPO, contrôle qualité, relevés terrain</li>
+      <li><strong>Analyser les données</strong> : notation multicritère, analyses croisées, indicateurs d'état</li>
+      <li><strong>Restituer les résultats</strong> : cartes thématiques, rapports, présentation en mairie</li>
+      <li><strong>Conduire un projet data</strong> : planning par phases, échanges avec le client, mise en production d'un outil décisionnel</li>
+    </ul>
+
+    <h3>Bilan</h3>
+    <p class="context">
+      Ce stage m'a permis de participer à toutes les étapes d'un projet SIG concret à fort impact territorial : compréhension du
+      besoin, structuration des données, relevés et vidéocodage, notation, cartographie, simulation budgétaire et restitution.
+      J'ai pu allier technique et compréhension métier, et confirmer mon intérêt pour la donnée appliquée à l'analyse et à l'aide
+      à la décision.
+    </p>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Killian Lamour - Portfolio Professionnel</p>
+  </footer>
+</body>
+</html>

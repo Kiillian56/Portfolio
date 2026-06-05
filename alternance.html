@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alternance - Killian Lamour</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    h3 { color: var(--bleu-fonce); margin-top: 40px; }
+    .section-visuelle { text-align: center; margin: 40px 0; }
+    .section-visuelle img { width: 95%; max-width: 1000px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+    ul { margin-left: 20px; }
+    .context { margin: 30px 0; font-size: 18px; text-align: justify; }
+    .header-projet { width: 100%; display: flex; justify-content: center; margin-bottom: 30px; }
+    .header-projet .inner { display: flex; align-items: center; gap: 15px; flex-wrap: wrap; justify-content: center; }
+    .header-projet img { height: 60px; max-width: 100%; }
+    .header-projet h2 { margin: 0; font-size: 28px; color: var(--bleu-fonce); text-align: center; line-height: 1.3; }
+    .header-projet .subtitle { display: block; font-size: 20px; font-weight: normal; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="sae.html">Projets & Réalisations</a></li>
+        <li><a href="stage.html">Stage</a></li>
+        <li><a href="alternance.html">Alternance</a></li>
+        <li><a href="perspectives.html">Perspectives</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <div class="header-projet">
+      <div class="inner">
+        <img src="images/logo-altho.png" alt="Logo Altho (Bret's)">
+        <h2>
+          Alternance chez Altho (Bret's) –<br>
+          <span class="subtitle">Pôle Data / Business Intelligence</span>
+        </h2>
+      </div>
+    </div>
+
+    <p><strong>Année :</strong> 2025 – 2026 (BUT 3 Sciences des Données)</p>
+    <p><strong>Encadrement :</strong> Paul Debuire (maître d'apprentissage) – Yann Cabanes (tuteur pédagogique)</p>
+    <p><strong>Service :</strong> Service informatique – pôle Data / BI – site de Saint-Gérand (Bretagne)</p>
+
+    <p class="context">
+      Altho est une entreprise bretonne spécialisée dans la production de chips (marque <strong>Bret's</strong>), leader
+      français du marché et filiale du groupe AGH. Au sein du <strong>pôle Data / BI</strong> du service informatique, je
+      participe à la conception, à la maintenance et à l'évolution des outils décisionnels utilisés au quotidien par les
+      métiers d'Altho et de plusieurs filiales du groupe. L'outil central de ce système décisionnel est
+      <strong>SAP BusinessObjects (BO)</strong>, alimenté par des bases <strong>SQL Server</strong> via une couche d'univers.
+    </p>
+
+    <h3>Objectifs de l'alternance</h3>
+    <ul>
+      <li>Concevoir et améliorer des rapports décisionnels dans SAP BusinessObjects</li>
+      <li>Accompagner les utilisateurs métiers en traduisant leurs besoins en solutions techniques</li>
+      <li>Réorganiser et fiabiliser l'environnement décisionnel existant</li>
+      <li>Contribuer à un projet d'architecture majeur : la migration Quartis</li>
+    </ul>
+
+    <h3>Création et modification de rapports (SAP BusinessObjects)</h3>
+    <p class="context">
+      Socle de mon activité tout au long de l'année : création et modification d'états, correction de requêtes et
+      réorganisation des dossiers de rapports. Pour chaque demande, j'analysais les univers disponibles, je vérifiais les
+      jointures, je construisais les requêtes puis je mettais en forme le rapport en l'adaptant au profil de l'utilisateur
+      destinataire. Les demandes couvraient des domaines variés : suivi de production, logistique (Sage X3), qualité et
+      consommations énergétiques.
+    </p>
+
+    <h3>Administration et support via la CMC</h3>
+    <ul>
+      <li>Gestion des utilisateurs, des groupes et des droits d'accès via la Central Management Console (CMC)</li>
+      <li>Suivi des licences et des sessions actives, planification d'envois automatiques de rapports</li>
+      <li>Support utilisateurs : réinitialisations de mots de passe, déblocages de comptes, problèmes d'affichage</li>
+    </ul>
+
+    <h3>Projet – Suivi énergétique pour Tiliz</h3>
+    <ul>
+      <li>Mise en place dans BO d'un suivi des consommations (eau, électricité, gaz), en remplacement d'une application Python interne</li>
+      <li>Collaboration avec le pôle Informatique Industrielle pour les relevés de compteurs et les groupes de machines</li>
+      <li>Rapport hautement personnalisable : filtres dynamiques par période, type d'énergie, groupe de machines et machine</li>
+      <li>Projet « passerelle » ayant permis de faire adopter BO par les utilisateurs de Tiliz</li>
+    </ul>
+
+    <div class="section-visuelle">
+      <img src="images/alternance-rapport-tiliz.png" alt="Rapport de consommation BO pour Tiliz">
+      <p>Rapport de suivi des consommations livré à Tiliz : filtres dynamiques et visualisations par machine.</p>
+    </div>
+
+    <h3>Projet – Indicateurs qualité et sécurité pour Ecofeutre</h3>
+    <ul>
+      <li>Deux tableaux de bord QHSE dans BO (Sécurité et Qualité), en remplacement de fichiers Google Sheets dispersés</li>
+      <li>Sécurité : pyramide de Bird, nombre de jours sans accident, répartition par service et par sexe, évolutions mensuelle et annuelle</li>
+      <li>Qualité : suivi des non-conformités, taux de réclamation, répartitions par type et par client / fournisseur</li>
+      <li>Gestion d'interlocuteurs aux attentes parfois divergentes (deux responsables QHSE sur deux sites)</li>
+    </ul>
+
+    <div class="section-visuelle">
+      <img src="images/alternance-dashboard-ecofeutre.png" alt="Tableau de bord Indicateurs Sécurité (Ecofeutre)">
+      <p>Tableau de bord « Indicateurs Sécurité » conçu pour Ecofeutre dans SAP BusinessObjects.</p>
+    </div>
+
+    <h3>Projet majeur – Migration Quartis</h3>
+    <p class="context">
+      Quartis est le MES (Manufacturing Execution System) qui assure le suivi de la production en temps réel sur les sites
+      industriels d'Altho. La migration a consisté à <strong>refondre l'architecture des univers BO</strong> pour séparer les
+      données par site de production (Saint-Gérand et Le Pouzin), supprimer un compte générique de contournement, et préparer
+      l'intégration d'un troisième site.
+    </p>
+    <ul>
+      <li>Séparation des univers par site, chacun connecté directement à sa propre base de données</li>
+      <li>Traitement de <strong>plus de 200 rapports existants</strong> : document de suivi partagé, communication aux utilisateurs, contrôle de cohérence des données avant / après migration</li>
+      <li>Architecture symétrique facilitant les comparaisons inter-sites et l'accueil du nouveau site NP2</li>
+    </ul>
+
+    <div class="section-visuelle">
+      <img src="images/alternance-quartis-avant.png" alt="Architecture des univers Quartis avant migration">
+      <p><strong>Avant :</strong> univers partagés et redirection selon le site, avec un compte générique de contournement (TEST_PZ).</p>
+      <img src="images/alternance-quartis-apres.png" alt="Architecture des univers Quartis après migration" style="margin-top:30px;">
+      <p><strong>Après :</strong> univers séparés par site (PZ / SG), chacun connecté directement à sa propre base de données.</p>
+    </div>
+
+    <h3>Projet – Environnement décisionnel du nouveau site NP2</h3>
+    <ul>
+      <li>Préparation, en amont de l'ouverture, de l'environnement décisionnel d'un nouveau site industriel</li>
+      <li>Périmètre applicatif large (Sage X3, AZAP, Quartis/MES, etc.) à décliner pour le site</li>
+      <li>Création des univers Quartis NP, configuration des connexions aux bases et harmonisation inter-sites</li>
+    </ul>
+
+    <h3>Mission annexe – Veille concurrentielle automatisée (Socofag)</h3>
+    <ul>
+      <li>Développement d'un script <strong>Python</strong> de web scraping pour suivre quotidiennement les prix du marché (granulés de bois)</li>
+      <li>Nettoyage et structuration des données, historisation dans un fichier de suivi</li>
+      <li>Exécution automatique planifiée, sans intervention manuelle</li>
+    </ul>
+
+    <h3>Outils et technologies</h3>
+    <ul>
+      <li><strong>SAP BusinessObjects (BO)</strong> et sa console d'administration (CMC)</li>
+      <li><strong>SQL Server</strong> – bases relationnelles, jointures, univers</li>
+      <li><strong>Python</strong> – web scraping et automatisation de tâches</li>
+      <li><strong>Sage X3</strong>, <strong>Quartis (MES)</strong>, Power Query</li>
+    </ul>
+
+    <h3>Compétences développées</h3>
+    <ul>
+      <li><strong>Techniques :</strong> maîtrise de BO, modélisation de données, administration de plateforme, programmation Python</li>
+      <li><strong>Méthodologiques :</strong> gestion de projet, suivi rigoureux, priorisation, documentation</li>
+      <li><strong>Professionnelles :</strong> communication avec des interlocuteurs non techniques, autonomie de bout en bout</li>
+    </ul>
+
+    <h3>Bilan</h3>
+    <p class="context">
+      Cette alternance constitue ma première expérience professionnelle structurante en Business Intelligence. Elle m'a permis
+      de mesurer concrètement le rôle de la donnée dans le pilotage d'une entreprise industrielle, de la prise en main des
+      outils jusqu'à des projets d'architecture décisionnelle comme la migration Quartis. Elle a renforcé mon souhait de
+      poursuivre vers un master orienté data / intelligence artificielle.
+    </p>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Killian Lamour - Portfolio Professionnel</p>
+  </footer>
+</body>
+</html>
